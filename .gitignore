@@ -1,0 +1,53 @@
+# Root .gitignore for FintechApp
+
+# Python / Django
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+*.sqlite3
+
+# Distribution / packaging
+*.egg-info/
+build/
+dist/
+
+# Node / frontend
+node_modules/
+/dist
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# coverage
+.coverage
+htmlcov/
+
+# Pytest
+.pytest_cache/
+
+# Misc
+*.swp
